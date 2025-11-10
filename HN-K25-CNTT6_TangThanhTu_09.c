@@ -140,7 +140,7 @@ int main(){
 					printf("nhap gia tri can tim kiem trong mang");
 					scanf("%d", &value);
 					for(i = 0 ; i < n ; i++){
-						if(arr[i] > value){
+						if(arr[i] == value){
 							printf("tim thay gia tri %d tai arr[%d].", value, i+1);
 							found = 1;
 							break;
@@ -185,3 +185,4 @@ int main(){
 	
 	return 0;
 }
+
